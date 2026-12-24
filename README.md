@@ -6,6 +6,8 @@
 
 ![A mechanic doing a pre-flight checklist inspection on a small propeller plane in a hangar](docs/hero.jpg)
 
+**Real scans, the grading axes and the patterns it catches, on the product page: [kenimoto.dev/products/mcp-scorecard/](https://kenimoto.dev/products/mcp-scorecard/?utm_source=github&utm_medium=readme&utm_campaign=mcp-scorecard)**
+
 > ⚠️ **Status: v0.1 alpha — under active development.**
 > Rules, thresholds, and scoring are being calibrated against real-world MCP servers.
 
